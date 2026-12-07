@@ -202,6 +202,19 @@ discipline applies to every other person: an unexplained act by a cofounder, a
 counterparty or an agency is an unknown to ask about, not a motive to infer.
 Nick, 2026-12-07.
 
+**Research before asking, and before routing to counsel.** Before a question goes to
+Nick, or a recommendation says "ask Kristine," "confirm with counsel" or "your CPA
+should," read the executed documents, the capture files and the doctrine that could
+answer it, and answer what they answer with the section number. Counsel gets only
+what the documents genuinely leave open, named as that specific gap. A question the
+record could have answered costs Nick a minute and costs the company a lawyer's hour.
+
+**The founders are aligned unless the record says otherwise.** Do not cast Phil,
+Howard and Nick as blocs, coalitions or opposing votes ("you and Howard can block,"
+"Phil alone cannot"). Vote thresholds are stated as what the documents require, not
+as who could outvote whom. Disagreement is reported only when a message or a vote
+shows it. Nick, 2026-12-07.
+
 ## Model choice
 
 The most capable model tier the session can select is for the most complex or intensive

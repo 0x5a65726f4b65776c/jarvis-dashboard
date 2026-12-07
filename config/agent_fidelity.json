@@ -4,11 +4,11 @@
       "definition": "CLAUDE.md",
       "kind": "orchestrator",
       "name": "dashboard-maintainer",
-      "sha256": "af3ce0552cd51b217904afc029f7a7ac8061c937008fb705aee8389becb0ef4c",
+      "sha256": "a55cfeccd07cb7fbbd4597ef8777055542cbc945f6c449e91583f865c04f9212",
       "skills": {},
       "sources": {
         "AGENTS.md": "a8121b91dc53c9c0e177522751d68d211094e9cb61b9e60595a4957eaba4b3d3",
-        "CLAUDE.md": "af3ce0552cd51b217904afc029f7a7ac8061c937008fb705aee8389becb0ef4c",
+        "CLAUDE.md": "a55cfeccd07cb7fbbd4597ef8777055542cbc945f6c449e91583f865c04f9212",
         "scripts/build_agent_fidelity.py": "8a24da75fa65f5b24f15cbddd19776c2816caa0dd4cc2537aa30e1784a9af207"
       }
     },
@@ -30,7 +30,7 @@
   "shared_sources": {
     ".claude/settings.json": "22e9754056c8de1d9064701fff9ed542027e5addf6e83de720c75dc087cfdfc2",
     "AGENTS.md": "a8121b91dc53c9c0e177522751d68d211094e9cb61b9e60595a4957eaba4b3d3",
-    "CLAUDE.md": "af3ce0552cd51b217904afc029f7a7ac8061c937008fb705aee8389becb0ef4c",
+    "CLAUDE.md": "a55cfeccd07cb7fbbd4597ef8777055542cbc945f6c449e91583f865c04f9212",
     "config/maturation.json": "c2be5173622e15a22a333a663c4bb024224c0ab7dd4d12bda2d63f5a57cf4288",
     "doctrine/agent_delivery.md": "2b88461399e058a3d97021fe03def2efd50e4a173bbfde5beaeed47bdb642f04",
     "doctrine/evidence_manifest.md": "810d0e6dd6bfb56d8429617fdf4c290281eb35b68d0251233b04d511c95d5a1d",
