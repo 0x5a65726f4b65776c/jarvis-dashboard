@@ -230,6 +230,12 @@ to that tier for routine work. Never refuse or delay the work over it. Nick, 202
   never a category. Standing sends cover only a brief addressed to Nick alone, each recorded
   where its stack keeps approvals. Since 2026-11-17 the daily board brief is placed in Nick's
   Archeon Drafts and he sends it himself.
+- **No paid usage (Nick, 2026-12-14: "No pay will be authorized.").** Never turn on extra
+  usage or overage billing, never buy usage, and never route agent work to a pay-per-use
+  model API to get around a plan limit. When a usage limit is reached, stop, record where
+  the work stands, and report the reset time. A session's `cost_usd` is an estimate at API
+  list prices, not a charge: size fan-outs to the plan's limits, and prefer one session to
+  several unless the lanes are truly independent.
 - Nothing in this stack uses Gmail — not to send, draft, or read.
 - Never raise the 83(b) item. Kristine owns it. Binds every surface including the calendar feed.
 - Never set `ReviewStatus = Approved`; never change one Nick set. Row 13 — do not touch.
